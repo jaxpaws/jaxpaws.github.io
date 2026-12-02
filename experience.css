@@ -17,14 +17,31 @@ h2 {
 }
 .experience-content {
     margin-bottom: 2rem;
+    display: flex;
+    flex-direction: column;
+    row-gap: 0.25rem;
+}
+details {
+    border: solid 1px black;
+    border-radius: 0.5rem;
+    background-color: #ced5fe;
+}
+summary {
+    cursor: pointer;
+    padding: 0.1rem;
+    padding-left: 0.3rem;
+    font-size: 1.05rem;
 }
 
 .experience-bullets {
+    padding: 0.5rem;
     padding-left: 1.5rem;
     display: flex;
     flex-direction: column;
     row-gap: 0.6rem;
     margin: 0;
+    background-color: white;
+    border-radius: 0 0 1rem 1rem;
 }
 .experience-bullets > li {
     padding-left: 0.5rem;
@@ -45,7 +62,18 @@ h2 {
     padding: 0.2rem;
 }
 
-
+@media (width >= 500px) {
+    details {
+        border: solid 1px black;
+        border-radius: 1rem;
+        background-color: #ced5fe;
+    }
+    summary {
+        cursor: pointer;
+        padding: 0.5rem;
+        font-size: 1.25rem;
+    }
+}
 
 @media (width >= 1200px) {
     #experience-listings {
