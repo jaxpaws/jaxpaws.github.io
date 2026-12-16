@@ -30,7 +30,6 @@ main {
     height: 200px;
     display: grid;
     grid-column: col-start / span 12;
-    gap: 10px;
     min-width: 250px;
     margin-bottom: 2rem;
 }
@@ -44,6 +43,7 @@ main {
     grid-column: 1;
     grid-row: 2;
     z-index: 200;
+    line-height: 2rem;
 }
 #intro-role {
     font-size: 1rem;
@@ -55,7 +55,7 @@ main {
 #intro-passion {
     font-size: 0.95rem;
     grid-column: 1;
-    grid-row: 8;
+    grid-row: 5 / 9;
     z-index: 200;
     line-height: 1.25rem;
     text-align: center;
@@ -75,6 +75,28 @@ main {
     background: black;
     padding: 0.25rem;
     border-radius: 3px;
+}
+#links {
+    grid-column: 1;
+    grid-row: 9 / 12;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 0 15%;
+    /* column-gap: 2rem; */
+    row-gap: 0.5rem;
+    z-index: 200;
+    margin-top: 0.25rem;
+    margin-bottom: 0.5rem;
+}
+.link-anchor {
+    display: block;
+    background-color: #3c51d9;
+    padding: 0.3rem 0.2rem;
+    border-radius: 0.5rem;
+    color: white;
+    align-content: center;
+    box-shadow: 2px 2px 1px white;
 }
 
 /* Services Section Styling */
@@ -139,12 +161,19 @@ main {
     color: black;
 }
 
+@media (width >= 300px) {
+    #links {
+        padding-left: 1rem;
+        column-gap: 1rem;
+        justify-content: left;
+    }
+}
+
 @media (width >= 500px) {
     /* Intro Banner Styling */
     #banner {
         grid-template-columns: repeat(12, [col-start] 1fr);
         grid-auto-rows: 1fr;
-        gap: 10px;
         height: 250px;
     }
     #intro-name {
@@ -168,17 +197,30 @@ main {
         font-weight: 400;
         font-size: 1.1rem;
         grid-column: col-start 1 / 10;
-        grid-row: 5;
+        grid-row: 5 / 8;
         margin-left: 2rem;
         align-self: center;
     }
     #headshot {
         grid-column: col-start 11 / 13;
-        grid-row: 1 / 7;
+        grid-row: 1 / 12;
         height: 220px;
         padding-top: 30px;
         opacity: 1;
         justify-self: self-end;
+    }
+    #links {
+        grid-column: 2 / 13;
+        grid-row: 9 / 11;
+        column-gap: 3rem;
+        margin: 0;
+    }
+    .link-anchor {
+        padding: 0.5rem 0.4rem;
+        border-radius: 0.5rem;
+        color: white;
+        font-size: 1.15rem;
+        box-shadow: 3px 3px 1px white;
     }
 
     /* Services Section Styling */
@@ -225,15 +267,28 @@ main {
         font-weight: 400;
         font-size: 1.2rem;
         grid-column: col-start 1 / 10;
-        grid-row: 5;
+        grid-row: 5 / 7;
         margin-left: 2rem;
         text-align: left;
+        line-height: 1.75rem;
     }
     #headshot {
         grid-column: col-start 10 / 13;
-        grid-row: 1 / 7;
+        grid-row: 1 / 12;
         height: 260px;
         padding-top: 40px;
+    }
+    #links {
+        grid-column: 2 / 13;
+        grid-row: 9 / 11;
+        column-gap: 3rem;
+    }
+    .link-anchor {
+        padding: 0.2rem 0.4rem;
+        border-radius: 0.5rem;
+        font-size: 1.25rem;
+        color: white;
+        box-shadow: 4px 4px 1px white;
     }
 
     #services-cards {
