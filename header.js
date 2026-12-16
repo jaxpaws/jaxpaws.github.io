@@ -88,7 +88,6 @@ class JaxHeader extends HTMLElement {
                     <span class="flex-row">
                         <a href="experience.html" ${classes['experience']}>Experience</a>
                         <a href="education.html" ${classes['education']}>Education</a>
-                        <a href="connect.html" ${classes['connect']}>Connect</a>
                     </span>
                 </nav>
             </div>
