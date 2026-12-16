@@ -19,7 +19,7 @@ h2 {
     padding-left: 0;
     align-items: center;
     padding: 0.25rem 0.25rem;
-    border: 2px solid #004B98;
+    border: 2px solid #042F4A;
     border-bottom-right-radius: 0.5rem;
     border-bottom-left-radius: 0.5rem;
     margin: 0;
@@ -52,7 +52,7 @@ main {
     text-align: center;
     font-weight: 400;
     padding: 0.5rem 0;
-    background-color: #004B98;
+    background-color: #042F4A;
     border-top-right-radius: 0.5rem;
     border-top-left-radius: 0.5rem;
     color: white;
