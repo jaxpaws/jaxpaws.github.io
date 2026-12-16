@@ -9,7 +9,7 @@ class JaxFooter extends HTMLElement {
         shadow.innerHTML = `
             <style>
                 #container {
-                    background-color: #3c51d9;
+                    background-color: #04314A;
                     padding: 0.75rem;
                 }
                 p {

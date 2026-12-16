@@ -21,27 +21,32 @@ h2 {
     flex-direction: column;
 }
 details {
-    border: solid 1px black;
-    background-color: #ced5fe;
+    border-bottom: solid 1px white;
 }
 summary {
     cursor: pointer;
-    padding: 0.1rem;
-    padding-left: 0.3rem;
-    font-size: 1.05rem;
+    padding: 0.4rem;
+    padding-left: 0.6rem;
+    font-size: 1.06rem;
+    color: white;
+    background-color: rgb(61, 121, 159);
 }
 
-.experience-bullets {
+.bullets {
     padding: 0.5rem;
     padding-left: 1.5rem;
     display: flex;
     flex-direction: column;
     row-gap: 0.6rem;
     margin: 0;
-    background-color: white;
+    color: black;
 }
-.experience-bullets > li {
+.bullets > li {
     padding-left: 0.5rem;
+}
+
+.experience-bullets {
+    background-color: rgb(61, 121, 159, 25%);
 }
 
 .skills {
@@ -54,20 +59,15 @@ summary {
     padding-left: 0;
 }
 .skills > li {
-    background-color: lightgrey;
+    background-color: rgb(74, 73, 4, 25%);
     border-radius: 0.25rem;
     padding: 0.2rem;
 }
 
 @media (width >= 500px) {
-    details {
-        border: solid 1px black;
-        background-color: #ced5fe;
-    }
     summary {
-        cursor: pointer;
         padding: 0.5rem;
-        font-size: 1.25rem;
+        font-size: 1.12rem;
     }
 }
 

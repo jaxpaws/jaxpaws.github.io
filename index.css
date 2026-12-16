@@ -22,9 +22,9 @@ main {
 #banner {
     background: repeating-conic-gradient(
         from 45deg at 90% 50%,
-        #4760ff 0deg 10deg,
-        #4258eb 10deg 20deg,
-        #3c51d9 20deg 30deg
+        #042F4A 0deg 10deg,
+        #034A7D 10deg 20deg,
+        #0067B0 20deg 30deg
     );
     width: 100%;
     height: 200px;
@@ -35,7 +35,6 @@ main {
 }
 #banner > p {
     color: white;
-    font-weight: 400;
 }
 #intro-name {
     font-size: 1.25rem;
@@ -44,6 +43,7 @@ main {
     grid-row: 2;
     z-index: 200;
     line-height: 2rem;
+    font-weight: 600;
 }
 #intro-role {
     font-size: 1rem;
@@ -51,6 +51,7 @@ main {
     grid-column: 1;
     grid-row: 3;
     z-index: 200;
+    font-weight: 400;
 }
 #intro-passion {
     font-size: 0.95rem;
@@ -60,6 +61,7 @@ main {
     line-height: 1.25rem;
     text-align: center;
     padding: 0 0.5rem;
+    font-weight: 400;
 }
 #headshot {
     grid-column: 1;
@@ -91,7 +93,7 @@ main {
 }
 .link-anchor {
     display: block;
-    background-color: #3c51d9;
+    background-color: #042F4A;
     padding: 0.3rem 0.2rem;
     border-radius: 0.5rem;
     color: white;
@@ -178,7 +180,6 @@ main {
     }
     #intro-name {
         color: white;
-        font-weight: 400;
         font-size: 1.5rem;
         grid-column: col-start 2 / 12;
         grid-row: 2;
@@ -186,7 +187,6 @@ main {
     }
     #intro-role {
         color: white;
-        font-weight: 400;
         font-size: 1.25rem;
         grid-column: col-start 3 / 12;
         grid-row: 3;
@@ -194,7 +194,6 @@ main {
     }
     #intro-passion {
         color: white;
-        font-weight: 400;
         font-size: 1.1rem;
         grid-column: col-start 1 / 10;
         grid-row: 5 / 8;
@@ -249,7 +248,6 @@ main {
     }
     #intro-name {
         color: white;
-        font-weight: 400;
         font-size: 1.5rem;
         grid-column: col-start 2 / 12;
         grid-row: 2;
@@ -257,14 +255,12 @@ main {
     }
     #intro-role {
         color: white;
-        font-weight: 400;
         font-size: 1.25rem;
         grid-column: col-start 3 / 12;
         grid-row: 3;
     }
     #intro-passion {
         color: white;
-        font-weight: 400;
         font-size: 1.2rem;
         grid-column: col-start 1 / 10;
         grid-row: 5 / 7;
